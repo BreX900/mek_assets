@@ -1,7 +1,10 @@
 
+## 3.1.2
+- build: allow `build: '>=4.0.4 <6.0.0'`
+- build: require `dart_style: ^3.1.4`
+
 ## 3.1.1
 - chore: removed `cli_util` dependency
-
 
 ## 3.1.0
 - feat: added `package` option for package code generation (append package name to path)
